@@ -1,0 +1,5 @@
+{
+  "name": "QueueStudy",
+  "description": "Website to manage and organize study schedules in a sequential, intelligent queue format.",
+  "requestFramePermissions": []
+}
